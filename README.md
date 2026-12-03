@@ -1,5 +1,7 @@
 # Veyra
 
+English | [Tiếng Việt](README.vi.md)
+
 **Trust starts at the source.**  
 Reference & Source Verification AI · by Nguyễn Việt An
 

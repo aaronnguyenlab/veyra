@@ -14,7 +14,11 @@ This documentation is based on the verified `veyra-1.3.2-claude.plugin` package 
 - [Changelog](../CHANGELOG.md) — version history recorded in the package README, not Git tags
 - [QA and testing](qa.md) — available test-case documents and their limits
 - [Security and privacy](../SECURITY.md) — verified disclosures and open questions
+- [Privacy and limitations](privacy-and-limitations.md) — user-facing data and accuracy cautions
+- [Support](../SUPPORT.md) — issue reporting and support boundaries
 - [Contributing](../CONTRIBUTING.md) — contribution process pending owner confirmation
+- [Proposed roadmap](../ROADMAP.md) — proposal only; pending owner confirmation
 - [Bug report form](../.github/ISSUE_TEMPLATE/bug_report.yml)
+- [Feature request form](../.github/ISSUE_TEMPLATE/feature_request.yml)
 
 The package is a Claude plugin. A ChatGPT-specific package and compatibility have not been verified. No package download link or installation commands are provided here.
