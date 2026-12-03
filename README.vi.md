@@ -7,6 +7,19 @@ Reference & Source Verification AI · by Nguyễn Việt An
 
 Veyra giúp sinh viên, nhà nghiên cứu và chuyên gia tạo reference nhất quán, đối chiếu thông tin thư mục với nguồn gốc và nêu rõ nội dung chưa xác minh được thay vì tự điền phần còn thiếu.
 
+## Nhận diện thương hiệu
+
+Các hình ảnh dưới đây là tài nguyên thương hiệu được cung cấp. Poster ra mắt là hình ảnh quảng bá; nội dung trên poster không phải xác minh độc lập về chức năng của gói plugin.
+
+<details>
+<summary>Xem bộ hình ảnh nhận diện Veyra</summary>
+
+<p><img src="assets/brand/veyra-logo-system.png" alt="Hệ thống logo Veyra gồm các biến thể logo chính, biểu tượng, xếp dọc, đơn sắc và huy hiệu màu xanh." width="720"></p>
+
+<p><img src="assets/brand/veyra-launch-poster.png" alt="Poster ra mắt Veyra nền xanh đậm, có logo và các mục về trích dẫn, xác minh nguồn, rà soát citation và đầu ra." width="480"></p>
+
+</details>
+
 ## Các kiểu trích dẫn
 
 - RMIT Harvard

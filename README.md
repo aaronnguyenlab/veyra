@@ -7,6 +7,19 @@ Reference & Source Verification AI · by Nguyễn Việt An
 
 Veyra helps students, researchers, and professionals format references and check bibliographic details against original sources. It flags information that cannot be verified instead of filling gaps with invented details.
 
+## Visual identity
+
+The images below are supplied brand assets. The launch poster is promotional artwork; its wording is not an independent verification of package behavior.
+
+<details>
+<summary>View the Veyra visual identity gallery</summary>
+
+<p><img src="assets/brand/veyra-logo-system.png" alt="Veyra logo system showing primary, icon, stacked, monochrome, and badge variants in green." width="720"></p>
+
+<p><img src="assets/brand/veyra-launch-poster.png" alt="Tall Veyra launch poster with a dark-green background, logo, and panels about referencing, source verification, citation review, and output." width="480"></p>
+
+</details>
+
 ## Referencing styles
 
 - RMIT Harvard
