@@ -27,4 +27,8 @@ The verified Claude package is `veyra-1.3.2-claude.plugin` (manifest version **1
 
 A ChatGPT-specific package has not been provided or verified. Claude compatibility should not be taken to imply ChatGPT compatibility.
 
+## Documentation
+
+See the [documentation index](docs/README.md) for user guides, installation status, package history, QA notes, and repository policies.
+
 Veyra is part of [AI for Academic Productivity](https://github.com/aaronnguyenlab/ai-academic-productivity), alongside [Nexora](https://github.com/aaronnguyenlab/nexora) and [Voxa](https://github.com/aaronnguyenlab/voxa).

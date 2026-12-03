@@ -1,0 +1,74 @@
+name: Bug report
+description: Report a reproducible issue with the verified Veyra Claude package.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Only the Claude plugin package has been verified; ChatGPT compatibility is unverified.
+        Use synthetic or public references. Do not include personal, confidential, or unpublished academic material.
+  - type: input
+    id: package_version
+    attributes:
+      label: Package version
+      description: Enter the version if known.
+      placeholder: "1.3.2"
+    validations:
+      required: false
+  - type: input
+    id: host
+    attributes:
+      label: Claude host or client
+      description: Name the host/client and version, if known.
+    validations:
+      required: false
+  - type: dropdown
+    id: style
+    attributes:
+      label: Referencing style
+      description: Select the style involved, if applicable.
+      options:
+        - Not applicable
+        - RMIT Harvard
+        - APA 7th
+        - Chicago A
+        - Chicago B
+        - IEEE
+        - Vancouver
+        - AGLC4
+    validations:
+      required: false
+  - type: input
+    id: test_case
+    attributes:
+      label: Documented test case
+      description: If relevant, enter a case ID from tests/test-cases.md (TC-01 to TC-26).
+    validations:
+      required: false
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Use synthetic or public examples only.
+      placeholder: "1. ...\n2. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+    validations:
+      required: true
+  - type: textarea
+    id: additional_context
+    attributes:
+      label: Additional context
+      description: Do not include personal, confidential, or unpublished source material.
+    validations:
+      required: false
