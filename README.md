@@ -1,7 +1,7 @@
 # Veyra
 
 **Trust starts at the source.**  
-Reference & Source Verification AI
+Reference & Source Verification AI · by Nguyễn Việt An
 
 Veyra helps students, researchers, and professionals format references and check bibliographic details against original sources. It flags information that cannot be verified instead of filling gaps with invented details.
 
@@ -23,6 +23,8 @@ Correct formatting does not guarantee that a source is reliable or that every ci
 
 ## Package and compatibility
 
-The package supplied for review is a Claude plugin. A ChatGPT-specific package has not been provided or verified. The package's own README includes usage guidance; separate English and Vietnamese installation guides have not yet been added to this repository. No GitHub Release is published yet.
+The verified Claude package is `veyra-1.3.2-claude.plugin` (manifest version **1.3.2**), attached to the unpublished draft release `v1.3.2`; it is not checked into this repository. The package includes seven referencing skills, a DOCX export script, branding assets, and documented test cases. The package's own README includes usage guidance; separate English and Vietnamese installation guides have not yet been added to this repository.
+
+A ChatGPT-specific package has not been provided or verified. Claude compatibility should not be taken to imply ChatGPT compatibility.
 
 Veyra is part of [AI for Academic Productivity](https://github.com/aaronnguyenlab/ai-academic-productivity), alongside [Nexora](https://github.com/aaronnguyenlab/nexora) and [Voxa](https://github.com/aaronnguyenlab/voxa).
