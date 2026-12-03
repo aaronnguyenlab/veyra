@@ -1,0 +1,31 @@
+name: Feature request
+description: Propose a possible improvement to Veyra.
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A feature request is a proposal only; submission does not imply acceptance or a roadmap commitment.
+        Only the Claude plugin package has been verified; ChatGPT compatibility is unverified.
+        Use synthetic or public references. Do not include personal, confidential, or unpublished academic material.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this address?
+      description: Describe the need without including private source material.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like Veyra to do?
+      description: Describe the proposed behavior. This is not a commitment to implement it.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Use synthetic or public examples only; omit personal, confidential, or unpublished source material.
+    validations:
+      required: false
